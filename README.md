@@ -1,6 +1,6 @@
 # Meu-Guia-de-Linguagem-Markdown-Basico
 
-#### Fiz esse guia enquanto estudava git e github, utilizei o guia do Gustavo Guanabara como base. -> [guia-markdown do curso de Git e GitHub do Curso em Vídeo](https://github.com/gustavoguanabara/git-github/blob/master/manuais-PDF/guia-markdown.pdf)
+#### Fiz esse guia curto e básico enquanto estudava git e github, utilizei o guia do Gustavo Guanabara como base. -> [guia-markdown do curso de Git e GitHub do Curso em Vídeo](https://github.com/gustavoguanabara/git-github/blob/master/manuais-PDF/guia-markdown.pdf)
 ***
 
 ## Fontes
