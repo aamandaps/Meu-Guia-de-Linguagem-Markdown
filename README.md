@@ -1,4 +1,5 @@
 # Meu-Guia-de-Linguagem-Markdown
+***
 
 # Hello World
 ## Hello World
@@ -26,3 +27,7 @@ Lista3
 
 ### Imagem
 <img width="736" height="699" alt="imgteste" src="https://github.com/user-attachments/assets/092606e8-2cd9-40e3-8c0d-db0d0d474672" />
+---
+
+### Link
+[Meu GitHub](github.com/aamandaps)
